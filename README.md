@@ -40,7 +40,7 @@ The verification is the other half of the project: a self-checking testbench wit
 │   └── waves.py          # VCD -> PNG renderer (matplotlib)
 ├── sim/                  # logs and VCDs (run output)
 └── docs/
-    ├── DOCUMENTATION.md  # full design + verification documentation
+    ├── Documentation.pdf # full design + verification documentation
     └── spi_mode0..3.png  # one waveform per mode
 ```
 
