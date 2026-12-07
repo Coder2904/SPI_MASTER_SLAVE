@@ -6,3 +6,10 @@
 *_compile
 *.vvp
 sim
+sim/*.vvp
+sim/obj_*/
+sim/mut/
+sim/*.log
+*.vcd.gz
+__pycache__/
+*.pyc
